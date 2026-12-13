@@ -58,3 +58,5 @@ This project description emphasizes your role in leveraging AWS EC2, Kubernetes,
 ### Aapke DevOps Wale Bhaiya
 ### [TrainWithShubham](https://www.trainwithshubham.com/)
 
+
+Argo CD GitOps deployment lab.
